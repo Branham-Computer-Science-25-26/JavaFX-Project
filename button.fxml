@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Imports JavaFX UI components -->
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- VBox is a layout that stacks items vertically -->
+<VBox spacing="10"
+      alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="LibraryController">
+
+    <!-- Text field where the user types a book title -->
+    <TextField fx:id="searchField"
+               promptText="Enter book title"/>
+
+    <!-- Button that calls the searchBook method -->
+    <Button text="Search"
+            onAction="#searchBook"/>
+
+    <!-- Button that calls the checkoutBook method -->
+    <Button text="Checkout"
+            onAction="#checkoutBook"/>
+
+    <!-- Button that calls the returnBook method -->
+    <Button text="Return"
+            onAction="#returnBook"/>
+
+    <!-- Label used to display book information and messages -->
+    <Label fx:id="statusLabel"
+           text="Enter a book to begin"/>
+
+    <!-- Displays the book cover image -->
+    <ImageView fx:id="coverImageView"
+               fitWidth="200"
+               fitHeight="300"
+               preserveRatio="true"/>
+
+</VBox>
